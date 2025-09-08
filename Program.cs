@@ -113,15 +113,30 @@ namespace Program {
             //}
 
             //задание4
-            Console.Write("Введите свой возраст: ");
-            int age = Convert.ToInt32(Console.ReadLine());
-            if (age >= 18)
+            //Console.Write("Введите свой возраст: ");
+            //int age = Convert.ToInt32(Console.ReadLine());
+            //if (age >= 18)
+            //{
+            //    Console.WriteLine("Доступ разрешен");
+            //}
+            //else{
+            //    Console.WriteLine("Доступ запрещен");
+
+            //}
+
+            //Задание 5 
+            Console.WriteLine("Введите целое число: ");
+            int number1 = Convert.ToInt32(Console.ReadLine());
+            Console.WriteLine("Введите целое число: ");
+            int number2 = Convert.ToInt32(Console.ReadLine());
+            Console.WriteLine();
+            if (number1 < number2)
             {
-                Console.WriteLine("Доступ разрешен");
+                Console.WriteLine(number1);
             }
-            else{
-                Console.WriteLine("Доступ запрещен");
-                 
+            else
+            {
+                Console.WriteLine(number2);
             }
         }
     }
