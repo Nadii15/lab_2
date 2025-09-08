@@ -112,6 +112,17 @@ namespace Program {
             //    Console.WriteLine(false);
             //}
 
+            //задание4
+            Console.Write("Введите свой возраст: ");
+            int age = Convert.ToInt32(Console.ReadLine());
+            if (age >= 18)
+            {
+                Console.WriteLine("Доступ разрешен");
+            }
+            else{
+                Console.WriteLine("Доступ запрещен");
+                 
+            }
         }
     }
 }
