@@ -216,21 +216,43 @@ namespace Program {
             //}
 
             //задание9
-            Console.WriteLine("Введите число: ");
-            int number = Convert.ToInt32(Console.ReadLine());
-            
-            switch (number)
+            //Console.WriteLine("Введите число: ");
+            //int number = Convert.ToInt32(Console.ReadLine());
+
+            //switch (number)
+            //{
+            //    case 1:
+            //        Console.WriteLine("Лёгкий");
+            //        break;
+            //    case 2:
+            //        Console.WriteLine("Средний");
+            //        break;
+            //    case 3:
+            //        Console.WriteLine("Сложный");
+            //        break;
+            //}
+
+            //задание10
+            namespace Program  //  это область, где находится код программы.
+    {
+        internal class Program  // Определяет класс Program. слово "internal" означает, что класс доступен только внутри текущего проекта.
+        {
+            static int health = 100;  //  целое число health (здоровье).
+
+            static void Main(string[] args)  // точка входа, откуда начинается выполнение.
             {
-                case 1:
-                    Console.WriteLine("Лёгкий");
-                    break;
-                case 2:
-                    Console.WriteLine("Средний");
-                    break;
-                case 3:
-                    Console.WriteLine("Сложный");
-                    break;
+                Console.WriteLine($"Здоровье персонажа: {health}");  // Выводит на экран текущее значение здоровья.
+                TakeDamage(30);  // Вызывает метод TakeDamage с параметром 30 — имитирует получение урона.
+            }
+
+            static void TakeDamage(int damage)  // Метод, который принимает урон и уменьшает здоровье.
+            {
+                health -= damage;  // Уменьшает значение health на величину damage.
+                Console.WriteLine($"Персонаж получил {damage} урона. Текущее здоровье: {health}.");  // Выводит сообщение о получении урона и новом значении здоровья.
             }
         }
+    }
+
+}
     }
 }
