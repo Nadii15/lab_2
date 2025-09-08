@@ -269,29 +269,67 @@ namespace Program {
             //});
 
             //Задание 12
-            Console.WriteLine("Введите первое число: ");
-            int number1 = Convert.ToInt32(Console.ReadLine());
-            Console.WriteLine("Введите второе число: ");
-            int number2 = Convert.ToInt32(Console.ReadLine());
-            Console.WriteLine("Введите третье число: ");
-            int number3 = Convert.ToInt32(Console.ReadLine());
-            int summs = 0;
+            //Console.WriteLine("Введите первое число: ");
+            //int number1 = Convert.ToInt32(Console.ReadLine());
+            //Console.WriteLine("Введите второе число: ");
+            //int number2 = Convert.ToInt32(Console.ReadLine());
+            //Console.WriteLine("Введите третье число: ");
+            //int number3 = Convert.ToInt32(Console.ReadLine());
+            //int summs = 0;
 
-            if (number1 > 0)
-            {
-                summs += number1;
-            }
-            if (number2 > 0)
-            {
-                summs += number2;
-            }
-            if  (number3 > 0)
-            {
-                summs += number3;
-            }
-           
-                Console.WriteLine(summs);
+            //if (number1 > 0)
+            //{
+            //    summs += number1;
+            //}
+            //if (number2 > 0)
+            //{
+            //    summs += number2;
+            //}
+            //if  (number3 > 0)
+            //{
+            //    summs += number3;
+            //}
 
+            //    Console.WriteLine(summs);
+
+            //Задание 13
+            Console.WriteLine("Вам даноо два пути.Путь А и Путь В. Какой вы выберете?");
+            Console.WriteLine();
+            string A = Console.ReadLine();
+            Console.WriteLine();
+            if(A == "A")
+            {    Console.WriteLine("Вы выбрали путь А. На этом пути вы встречаете дракона. Сможите ли вы ответить на его загадку? ");
+                Console.WriteLine();
+                Console.WriteLine("Дракон говорит: Кто не дышит, но живет; хоть не нужно — много пьет; и в жизни, и в смерти тело как лед.");
+                Console.WriteLine();
+                string otvet = Console.ReadLine();
+                switch (otvet)
+                {
+                    case "рыба":
+                        Console.WriteLine("МОЛОДЕЦ! это правельный ответ. Дракон открывает тебе дверь в следующию комнату.");
+                        break;
+                    default:
+                        Console.WriteLine("К сожалению ты ошибся ХА-ХА-ХА. ДРАКОН ВАС СХАВАЛ");
+                        break;
+                }
+            }
+            else
+            {
+                Console.WriteLine("Вы выбрали путь В. На этом пути вы попадаете в тёмную комнату с двумя дверями. Какую дверь вы выберете?");
+                Console.WriteLine();
+                Console.WriteLine("Вы можете выбрать только одну из дверей. Если вы выберете правильно, получите сокровища. Если нет, попадете в ловушку");
+                Console.WriteLine();
+                int otvet2 = Convert.ToInt32(Console.ReadLine());
+                switch (otvet2)
+                {
+                    case 1:
+                        Console.WriteLine("Да ты везунчик. Именно за это дверью скрывались сокровища Dungeon Master’а. ");
+                        break;
+                    case 2:
+                        Console.WriteLine("О НЕЕЕТ ТЫ ПОПАЛ В ЛОВУШКУ С ЯДОВИТЫМИ ШИПАМ. ХА-ХА-ХА");
+                        break;
+                }
+            }
         }
     }
 }
