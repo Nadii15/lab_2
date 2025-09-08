@@ -125,18 +125,41 @@ namespace Program {
             //}
 
             //Задание 5 
-            Console.WriteLine("Введите целое число: ");
+            //Console.WriteLine("Введите целое число: ");
+            //int number1 = Convert.ToInt32(Console.ReadLine());
+            //Console.WriteLine("Введите целое число: ");
+            //int number2 = Convert.ToInt32(Console.ReadLine());
+            //Console.WriteLine();
+            //if (number1 < number2)
+            //{
+            //    Console.WriteLine(number1);
+            //}
+            //else
+            //{
+            //    Console.WriteLine(number2);
+            //}
+
+            //задание 6
+            Console.WriteLine("Введите первое число: ");
             int number1 = Convert.ToInt32(Console.ReadLine());
-            Console.WriteLine("Введите целое число: ");
+            Console.WriteLine("Введите знак: ");
+            string znak = Console.ReadLine();
+            Console.WriteLine("Введите второе число:");
             int number2 = Convert.ToInt32(Console.ReadLine());
-            Console.WriteLine();
-            if (number1 < number2)
-            {
-                Console.WriteLine(number1);
-            }
-            else
-            {
-                Console.WriteLine(number2);
+
+            switch(znak){
+                case "+":
+                    Console.WriteLine($"{number1} + {number2} = {number1 + number2}");
+                    break;
+                case "*":
+                    Console.WriteLine($"{number1} * {number2} = {number1 * number2}");
+                    break;
+                case "-":
+                    Console.WriteLine($"{number1} - {number2} = {number1 - number2}");
+                    break;
+                case "/":
+                    Console.WriteLine($"{number1} / {number2} = {number1 / number2}");
+                    break;
             }
         }
     }
