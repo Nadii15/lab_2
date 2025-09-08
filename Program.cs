@@ -254,23 +254,44 @@ namespace Program {
             //    }
 
             //задание 11
-            Console.WriteLine("Введите класс: ");   
-            string clas = Console.ReadLine().ToLower();
-            Console.WriteLine(clas switch
+            //Console.WriteLine("Введите класс: ");   
+            //string clas = Console.ReadLine().ToLower();
+            //Console.WriteLine(clas switch
+            //{
+            //    "войн" => "ближний",
+            //    "паладин" => "ближний",
+            //    "варвар" => "ближний",
+            //    "разбойник" => "ближний",
+            //    "маг" => "дальнобойцик",
+            //    "охотник" => "дальнобойцик",
+            //    "друинд" => "дальнобойцик",
+            //    "жрец" => "дальнобойцик"
+            //});
+
+            //Задание 12
+            Console.WriteLine("Введите первое число: ");
+            int number1 = Convert.ToInt32(Console.ReadLine());
+            Console.WriteLine("Введите второе число: ");
+            int number2 = Convert.ToInt32(Console.ReadLine());
+            Console.WriteLine("Введите третье число: ");
+            int number3 = Convert.ToInt32(Console.ReadLine());
+            int summs = 0;
+
+            if (number1 > 0)
             {
-                "войн" => "ближний",
-                "паладин" => "ближний",
-                "варвар" => "ближний",
-                "разбойник" => "ближний",
-                "маг" => "дальнобойцик",
-                "охотник" => "дальнобойцик",
-                "друинд" => "дальнобойцик",
-                "жрец" => "дальнобойцик"
-            });
+                summs += number1;
+            }
+            if (number2 > 0)
+            {
+                summs += number2;
+            }
+            if  (number3 > 0)
+            {
+                summs += number3;
+            }
+           
+                Console.WriteLine(summs);
 
-
-
-
-}
+        }
     }
 }
