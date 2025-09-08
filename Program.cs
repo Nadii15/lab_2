@@ -78,7 +78,21 @@ namespace Program {
             //{
             //    Console.WriteLine($"Число {number} не чётное");
             //}
-            
+
+            //задание 2
+            //Console.Write("Введиете пороль: ");
+            //string input1 = Console.ReadLine();
+            //Console.Write("Повторите пароль: ");
+            //string input2 = Console.ReadLine();
+
+            //if (input1 == input2) {
+            //    Console.WriteLine("Пароль совпадает");
+
+            //}
+            //else {
+            //    Console.WriteLine("Пароль не совпадает");
+
+            //}
 
 
         }
