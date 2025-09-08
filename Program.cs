@@ -1,5 +1,7 @@
 ﻿using System;
 using System.ComponentModel.Design;
+using System.ComponentModel.Design.Serialization;
+using System.Net.NetworkInformation;
 namespace Program {
     class Program {
         static void Main(string[] args) {
@@ -94,6 +96,21 @@ namespace Program {
 
             //}
 
+            ////Задание 3
+            //Console.Write("Введите целое положительное четырёхзначное число: ");
+            //int number = Convert.ToInt32(Console.ReadLine());
+            //int i1 = number / 1000;
+            //int i2 = (number / 100) % 10;
+            //int i3 = (number / 10) % 10;
+            //int i4 = number % 10;
+            //if (i1 + i4 == i2 - i3)
+            //{
+            //    Console.WriteLine(true);
+            //}
+            //else
+            //{
+            //    Console.WriteLine(false);
+            //}
 
         }
     }
