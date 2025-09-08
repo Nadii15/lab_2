@@ -214,6 +214,23 @@ namespace Program {
             //        Console.WriteLine($"{number1} / {number2} = {number1 / number2}");
             //        break;
             //}
+
+            //задание9
+            Console.WriteLine("Введите число: ");
+            int number = Convert.ToInt32(Console.ReadLine());
+            
+            switch (number)
+            {
+                case 1:
+                    Console.WriteLine("Лёгкий");
+                    break;
+                case 2:
+                    Console.WriteLine("Средний");
+                    break;
+                case 3:
+                    Console.WriteLine("Сложный");
+                    break;
+            }
         }
     }
 }
