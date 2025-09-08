@@ -140,25 +140,54 @@ namespace Program {
             //}
 
             //задание 6
-            Console.WriteLine("Введите первое число: ");
-            int number1 = Convert.ToInt32(Console.ReadLine());
-            Console.WriteLine("Введите знак: ");
-            string znak = Console.ReadLine();
-            Console.WriteLine("Введите второе число:");
-            int number2 = Convert.ToInt32(Console.ReadLine());
+            //Console.WriteLine("Введите первое число: ");
+            //int number1 = Convert.ToInt32(Console.ReadLine());
+            //Console.WriteLine("Введите знак: ");
+            //string znak = Console.ReadLine();
+            //Console.WriteLine("Введите второе число:");
+            //int number2 = Convert.ToInt32(Console.ReadLine());
 
-            switch(znak){
-                case "+":
-                    Console.WriteLine($"{number1} + {number2} = {number1 + number2}");
+            //switch(znak){
+            //    case "+":
+            //        Console.WriteLine($"{number1} + {number2} = {number1 + number2}");
+            //        break;
+            //    case "*":
+            //        Console.WriteLine($"{number1} * {number2} = {number1 * number2}");
+            //        break;
+            //    case "-":
+            //        Console.WriteLine($"{number1} - {number2} = {number1 - number2}");
+            //        break;
+            //    case "/":
+            //        Console.WriteLine($"{number1} / {number2} = {number1 / number2}");
+            //        break;
+            //}
+
+            //Задание 7 
+            Console.WriteLine("Введите второе цифр:");
+            int number = Convert.ToInt32(Console.ReadLine());
+
+            switch (number)
+            {
+                case 1:
+                    Console.WriteLine("Понедельник");
                     break;
-                case "*":
-                    Console.WriteLine($"{number1} * {number2} = {number1 * number2}");
+                case 2:
+                    Console.WriteLine("Вторник");
                     break;
-                case "-":
-                    Console.WriteLine($"{number1} - {number2} = {number1 - number2}");
+                case 3:
+                    Console.WriteLine("Среда");
                     break;
-                case "/":
-                    Console.WriteLine($"{number1} / {number2} = {number1 / number2}");
+                case 4:
+                    Console.WriteLine("Четверг");
+                    break;
+                case 5:
+                    Console.WriteLine("Пятница");
+                    break;
+                case 6:
+                    Console.WriteLine("Суббота");
+                    break;
+                case 7:
+                    Console.WriteLine("Воскресень");
                     break;
             }
         }
